@@ -39,7 +39,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        release: ['10.1', '11.1']
+        release: ['10.2', '11.1']
     steps:
       - uses: actions/checkout@v4
       - run: curl -fsSL -o ani-cli.upstream "$UPSTREAM_URL"
